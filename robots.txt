@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://makobenis-sudo.github.io/WEDE5020_PoE/sitemap.xml
